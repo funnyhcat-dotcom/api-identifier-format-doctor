@@ -1,0 +1,21 @@
+{
+  "name": "api-identifier-format-doctor",
+  "version": "0.1.0",
+  "description": "CLI checker for API identifier format documentation quality.",
+  "type": "module",
+  "bin": {
+    "api-identifier-format-doctor": "bin/api-identifier-format-doctor.js"
+  },
+  "scripts": {
+    "check": "node --test && node bin/api-identifier-format-doctor.js examples/good.md --min-score 90 && node bin/api-identifier-format-doctor.js examples/bad.md --min-score 90 --expect-fail",
+    "test": "node --test"
+  },
+  "keywords": ["api", "identifier", "uuid", "ulid", "developer-experience", "documentation", "cli"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "files": ["bin/", "src/", "examples/", "docs/", "assets/", "README.md", "LICENSE", "CHANGELOG.md"],
+  "repository": { "type": "git", "url": "git+https://github.com/funnyhcat-dotcom/api-identifier-format-doctor.git" },
+  "bugs": { "url": "https://github.com/funnyhcat-dotcom/api-identifier-format-doctor/issues" },
+  "homepage": "https://github.com/funnyhcat-dotcom/api-identifier-format-doctor#readme"
+}
